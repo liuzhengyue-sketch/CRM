@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>本地 CRM</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">CRM</span>
+          <div>
+            <strong>本地 CRM</strong>
+            <small>线索到项目管理</small>
+          </div>
+        </div>
+        <nav class="module-nav" id="moduleNav"></nav>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">工作台</p>
+            <h1 id="moduleTitle">线索</h1>
+          </div>
+          <div class="top-actions">
+            <input id="globalSearch" type="search" placeholder="搜索公司、姓名、备注">
+            <select id="statusFilter" aria-label="状态筛选"></select>
+            <button class="primary" id="newRecordBtn" type="button">新增</button>
+          </div>
+        </header>
+
+        <section class="metrics" id="metrics"></section>
+
+        <section class="content-grid">
+          <div class="table-panel">
+            <div class="table-header">
+              <strong id="tableTitle">线索列表</strong>
+              <span id="recordCount">0 条</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead id="tableHead"></thead>
+                <tbody id="tableBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <aside class="editor-panel">
+            <div class="editor-head">
+              <div>
+                <p class="eyebrow">资料</p>
+                <h2 id="formTitle">新增线索</h2>
+              </div>
+              <button class="ghost" id="resetFormBtn" type="button">清空</button>
+            </div>
+            <form id="recordForm" class="record-form"></form>
+          </aside>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

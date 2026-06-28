@@ -1,0 +1,14 @@
+{
+  "name": "local-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A lightweight local CRM with leads, customers, opportunities, and projects.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed:supabase": "node scripts/seed-supabase.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
