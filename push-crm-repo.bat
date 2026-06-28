@@ -27,6 +27,11 @@ echo Git version:
 git --version
 git --version>> "%LOG_FILE%" 2>&1
 
+echo.
+echo Marking this folder as a trusted Git directory...
+git config --global --add safe.directory "%CD%"
+git config --global --add safe.directory "%CD%">> "%LOG_FILE%" 2>&1
+
 git branch -M main
 git remote remove origin >nul 2>nul
 git remote add origin https://github.com/liuzhengyue-sketch/CRM.git
